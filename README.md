@@ -7,9 +7,9 @@
     <a href="https://github.com/GameModify/kinopoisk-extension/releases/latest">Открыть релиз</a>
   </p>
   <p>
-    <img alt="Скрипт для Tampermonkey" src="https://img.shields.io/badge/Tampermonkey-userscript-444444?style=flat-square" />
-    <a href="https://github.com/GameModify/kinopoisk-extension/releases/tag/v1.3.1"><img alt="Версия 1.3.1" src="https://img.shields.io/badge/версия-1.3.1-8e77ff?style=flat-square" /></a>
-    <a href="LICENSE"><img alt="Лицензия MIT" src="https://img.shields.io/badge/лицензия-MIT-3f7857?style=flat-square" /></a>
+    <a href="https://www.tampermonkey.net/"><img alt="Tampermonkey Userscript" src="docs/badges/tampermonkey.svg" /></a>
+    <a href="https://github.com/GameModify/kinopoisk-extension/releases/tag/v1.3.1"><img alt="Release v1.3.1" src="docs/badges/release.svg" /></a>
+    <a href="LICENSE"><img alt="License MIT" src="docs/badges/license.svg" /></a>
   </p>
 </div>
 

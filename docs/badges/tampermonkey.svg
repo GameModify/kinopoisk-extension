@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="204" height="24" role="img" aria-label="Tampermonkey Userscript">
+  <title>Tampermonkey Userscript</title>
+  <rect width="126" height="24" fill="#222b36"/>
+  <rect x="126" width="78" height="24" fill="#515e70"/>
+  <g transform="translate(7 4)"><rect x="1" y="1" width="14" height="14" rx="2" fill="#eee"/><circle cx="5" cy="10" r="2.6"/><circle cx="11" cy="10" r="2.6"/></g>
+  <g fill="#fff" font-family="Verdana, DejaVu Sans, sans-serif" font-size="12">
+    <text x="29" y="16">Tampermonkey</text>
+    <text x="165" y="16" text-anchor="middle">Userscript</text>
+  </g>
+</svg>

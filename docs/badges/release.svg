@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="139" height="24" role="img" aria-label="Release v1.3.1">
+  <title>Release v1.3.1</title>
+  <rect width="83" height="24" fill="#222b36"/>
+  <rect x="83" width="56" height="24" fill="#7051bd"/>
+  <g transform="translate(7 4)"><path fill="none" stroke="#c3b4ff" stroke-width="1.5" stroke-linejoin="round" d="M1 2h7l7 7-6 6-8-8z"/><circle cx="5" cy="5.6" r="1.4" fill="#c3b4ff"/></g>
+  <g fill="#fff" font-family="Verdana, DejaVu Sans, sans-serif" font-size="12">
+    <text x="29" y="16">Release</text>
+    <text x="111" y="16" text-anchor="middle">v1.3.1</text>
+  </g>
+</svg>
